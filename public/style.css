@@ -1,0 +1,522 @@
+
+/* =====================================
+   THE GREAT WISH PROJECT 2027
+   MAIN WEBSITE STYLING
+===================================== */
+
+:root {
+    --red: #b5121b;
+    --dark-red: #8c0e15;
+    --cream: #f5ecd7;
+    --black: #211d18;
+    --muted: #776b5d;
+    --gold: #b79a60;
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    background: var(--cream);
+    color: var(--black);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button,
+a {
+    touch-action: manipulation;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: default;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* PAGE CONTAINERS */
+
+.home-container,
+.details-container,
+.payment-container,
+.wish-container {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 20px;
+}
+
+/* HOMEPAGE TICKET */
+
+.ticket {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    background: var(--red);
+    padding: 22px;
+    box-shadow: 0 12px 35px rgba(80, 30, 15, 0.12);
+
+    /* Perforated ticket edges */
+
+    mask:
+        radial-gradient(
+            ellipse 6px 9px at 6px 12px,
+            transparent 98%,
+            #000 100%
+        ) -6px 0 / 100% 24px repeat-y,
+        radial-gradient(
+            ellipse 6px 9px at 6px 12px,
+            transparent 98%,
+            #000 100%
+        ) 6px 0 / 100% 24px repeat-y,
+        radial-gradient(
+            ellipse 9px 6px at 12px 6px,
+            transparent 98%,
+            #000 100%
+        ) 0 -6px / 24px 100% repeat-x,
+        radial-gradient(
+            ellipse 9px 6px at 12px 6px,
+            transparent 98%,
+            #000 100%
+        ) 0 6px / 24px 100% repeat-x;
+
+    mask-composite: intersect;
+}
+
+.ticket-content {
+    background: var(--cream);
+    border: 2px solid var(--dark-red);
+    outline: 1px solid var(--cream);
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* PROJECT NAME */
+
+.project-name {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    line-height: 1.7;
+    text-align: center;
+    color: var(--black);
+}
+
+/* DECORATIVE STARS */
+
+.decorative-stars {
+    color: var(--red);
+    font-size: 21px;
+    letter-spacing: 7px;
+    margin: 22px 0;
+}
+
+/* HOMEPAGE HEADING */
+
+.main-heading {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 900;
+    line-height: 1.05;
+}
+
+.your-text {
+    display: block;
+    font-size: 30px;
+    letter-spacing: 5px;
+}
+
+.year-text {
+    display: block;
+    color: var(--red);
+    font-size: clamp(80px, 19vw, 130px);
+    letter-spacing: -5px;
+    margin: 8px 0;
+}
+
+.wish-text {
+    display: block;
+    font-size: clamp(32px, 8vw, 48px);
+    font-weight: 700;
+    color: var(--black);
+}
+
+.home-subtitle {
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 20px 0 25px;
+}
+
+/* BUTTONS */
+
+.primary-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 52px;
+    padding: 15px 24px;
+    background: var(--red);
+    color: white;
+    border: 2px solid var(--red);
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-align: center;
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.primary-btn:hover {
+    background: var(--dark-red);
+    border-color: var(--dark-red);
+    box-shadow: 0 5px 15px rgba(181, 18, 27, 0.2);
+}
+
+.primary-btn:active {
+    transform: scale(0.97);
+}
+
+.primary-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.primary-btn:focus-visible,
+.willow-stick:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 5px;
+}
+
+/* FOOTER */
+
+.home-footer {
+    margin-top: 28px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: var(--muted);
+    text-align: center;
+    line-height: 1.8;
+}
+
+/* DETAILS AND PAYMENT CARDS */
+
+.form-card,
+.payment-card {
+    width: 100%;
+    max-width: 480px;
+    padding: 35px;
+    background: var(--cream);
+    border: 2px solid var(--red);
+    outline: 1px solid var(--red);
+    outline-offset: 6px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(80, 30, 15, 0.08);
+}
+
+/* PAGE HEADINGS */
+
+.page-heading {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(30px, 7vw, 42px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.page-subtitle {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* DETAILS FORM */
+
+#wishForm {
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    display: block;
+    width: 100%;
+    padding: 13px 14px;
+    background: #fffaf0;
+    border: 1px solid #cbbda7;
+    border-radius: 3px;
+    color: var(--black);
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: var(--red);
+    box-shadow: 0 0 0 2px rgba(181, 18, 27, 0.08);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #998b7b;
+    font-size: 13px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+    line-height: 1.6;
+}
+
+.privacy-note {
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.7;
+    text-align: center;
+    margin: 15px 0 22px;
+}
+
+.disclaimer {
+    font-size: 10px;
+    color: var(--muted);
+    line-height: 1.7;
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* PAYMENT PAGE */
+
+.payment-amount {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(80px, 20vw, 120px);
+    font-weight: 900;
+    color: var(--red);
+    line-height: 1;
+    margin: 25px 0;
+}
+
+.payment-description {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.payment-note,
+.secure-payment {
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.7;
+    margin-top: 18px;
+}
+
+#paymentStatus,
+#wishStatus {
+    text-align: center;
+    font-size: 13px;
+    color: var(--red);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* WISH PAGE */
+
+.wish-container {
+    text-align: center;
+    overflow: hidden;
+}
+
+.wish-instruction {
+    font-size: 15px;
+    color: var(--muted);
+    line-height: 1.7;
+    margin-top: 10px;
+}
+
+.willow-stage {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    height: clamp(260px, 65vw, 360px);
+    margin: 20px auto;
+    isolation: isolate;
+}
+
+.tap-instruction {
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--black);
+    margin: 15px 0;
+}
+
+/* FINAL WISH MESSAGE */
+
+.final-message {
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.final-message h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(26px, 6vw, 36px);
+    color: var(--red);
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.final-message p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.final-message h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 23px;
+    line-height: 1.5;
+    margin: 22px 0;
+}
+
+.final-message .primary-btn {
+    max-width: 260px;
+    margin-top: 10px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 600px) {
+
+    .home-container,
+    .details-container,
+    .payment-container,
+    .wish-container {
+        padding: 30px 18px;
+    }
+
+    .ticket {
+        padding: 16px;
+        max-width: 400px;
+    }
+
+    .ticket-content {
+        padding: 30px 15px;
+    }
+
+    .project-name {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .your-text {
+        font-size: 25px;
+    }
+
+    .year-text {
+        letter-spacing: -3px;
+    }
+
+    .form-card,
+    .payment-card {
+        padding: 25px 20px;
+    }
+
+    .primary-btn {
+        min-height: 52px;
+        font-size: 12px;
+        letter-spacing: 1.5px;
+    }
+
+    .home-subtitle {
+        font-size: 12px;
+    }
+
+    .decorative-stars {
+        margin: 18px 0;
+    }
+
+    .wish-instruction,
+    .tap-instruction {
+        font-size: 13px;
+    }
+
+    .home-footer {
+        font-size: 10px;
+    }
+}
+
+/* SMALL PHONES */
+
+@media screen and (max-width: 360px) {
+
+    .ticket {
+        padding: 12px;
+    }
+
+    .ticket-content {
+        padding: 25px 10px;
+    }
+
+    .year-text {
+        font-size: 75px;
+    }
+
+    .wish-text {
+        font-size: 30px;
+    }
+
+    .form-card,
+    .payment-card {
+        padding: 20px 15px;
+    }
+}

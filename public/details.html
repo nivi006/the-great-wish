@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#b5121b">
+
+    <title>Make Your Wish | The Great Wish Project 2027</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animation.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="details-page">
+
+    <main class="details-container">
+
+        <div class="form-card">
+
+            <p class="project-name">
+                THE GREAT WISH PROJECT 2027
+            </p>
+
+            <div class="decorative-stars">
+                ✦ ✧ ✦
+            </div>
+
+            <h1 class="page-heading">
+                What do you wish for?
+            </h1>
+
+            <p class="page-subtitle">
+                Every wish begins with a little hope.
+            </p>
+
+            <form id="wishForm">
+
+                <div class="form-group">
+                    <label for="firstName">First Name</label>
+
+                    <input type="text"
+                           id="firstName"
+                           name="firstName"
+                           placeholder="Enter your first name"
+                           maxlength="60"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="lastName">Surname</label>
+
+                    <input type="text"
+                           id="lastName"
+                           name="lastName"
+                           placeholder="Enter your surname"
+                           maxlength="60"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="state">State</label>
+
+                    <input type="text"
+                           id="state"
+                           name="state"
+                           placeholder="Enter your state"
+                           maxlength="80"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="wish">Your 2027 Wish</label>
+
+                    <textarea id="wish"
+                              name="wish"
+                              rows="5"
+                              maxlength="1000"
+                              placeholder="If you could have one wish come true in 2027, what would it be?"
+                              required></textarea>
+                </div>
+
+                <p class="privacy-note">
+                    🔒 Your wish is private and will never
+                    be displayed publicly.
+                </p>
+
+                <button type="submit"
+                        class="primary-btn"
+                        id="claimBtn">
+                    CLAIM MY FREE WISH &#8599;
+                </button>
+
+            </form>
+
+            <p class="disclaimer">
+                A symbolic wishing experience.
+                Wishes are not guaranteed to come true.
+            </p>
+
+        </div>
+
+        <footer class="home-footer">
+            One wish. A little hope. Endless possibilities.
+        </footer>
+
+    </main>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
