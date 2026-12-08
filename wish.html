@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#b5121b">
+
+    <title>One Wish Willow | The Great Wish Project 2027</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animation.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="wish-page">
+
+    <main class="wish-container" id="wishContainer" hidden>
+
+        <p class="project-name">
+            THE GREAT WISH PROJECT 2027
+        </p>
+
+        <h1 class="page-heading">
+            One Wish Willow
+        </h1>
+
+        <p class="wish-instruction" id="wishInstruction">
+            A little magic awaits you...
+        </p>
+
+        <div class="willow-stage" id="willowStage">
+
+            <!-- ONE WISH WILLOW BOX -->
+
+            <div class="willow-box" id="willowBox">
+
+                <div class="box-back"></div>
+
+                <div class="box-interior"></div>
+
+                <div class="box-lid" id="boxLid">
+
+                    <div class="box-decoration">
+                        ✦
+                    </div>
+
+                    <div class="box-brand">
+                        ONE<br>
+                        WISH<br>
+                        WILLOW
+                    </div>
+
+                    <div class="box-illustration">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div class="box-caption">
+                        ONE WISH.<br>
+                        ENDLESS POSSIBILITIES.
+                    </div>
+
+                </div>
+
+                <div class="box-side"></div>
+
+            </div>
+
+            <!-- ONE WISH WILLOW STICK -->
+
+            <button type="button"
+                    class="willow-stick"
+                    id="willowStick"
+                    aria-label="Break the One Wish Willow"
+                    disabled>
+
+                <!-- LEFT HALF -->
+
+                <span class="stick-half stick-left">
+
+                    <span class="twig twig-1"></span>
+                    <span class="twig twig-2"></span>
+                    <span class="twig twig-3"></span>
+                    <span class="twig twig-4"></span>
+                    <span class="twig twig-5"></span>
+
+                    <span class="wood-grain"></span>
+                    <span class="broken-edge"></span>
+
+                </span>
+
+                <!-- RIGHT HALF -->
+
+                <span class="stick-half stick-right">
+
+                    <span class="twig twig-1"></span>
+                    <span class="twig twig-2"></span>
+                    <span class="twig twig-3"></span>
+                    <span class="twig twig-4"></span>
+                    <span class="twig twig-5"></span>
+
+                    <span class="wood-grain"></span>
+                    <span class="broken-edge"></span>
+
+                </span>
+
+            </button>
+
+            <!-- MAGIC PARTICLES -->
+
+            <div class="magic-particles" id="magicParticles"
+                 aria-hidden="true">
+
+                <span>✦</span>
+                <span>✧</span>
+                <span>✦</span>
+                <span>✧</span>
+                <span>✦</span>
+                <span>✧</span>
+                <span>✦</span>
+                <span>✧</span>
+
+            </div>
+
+        </div>
+
+        <p class="tap-instruction" id="tapInstruction" hidden>
+            Close your eyes. Think of your wish.<br>
+            Tap the willow to break it.
+        </p>
+
+        <!-- FINAL MESSAGE -->
+
+        <section class="final-message"
+                 id="finalMessage"
+                 aria-live="polite"
+                 hidden>
+
+            <div class="decorative-stars">
+                ✦ ✧ ✦
+            </div>
+
+            <h2>Your wish has been released.</h2>
+
+            <p>
+                Somewhere between hope and magic,
+                your wish begins its journey.
+            </p>
+
+            <h3>May 2027 make it come true.</h3>
+
+            <a href="index.html" class="primary-btn">
+                BACK TO HOME
+            </a>
+
+        </section>
+
+        <footer class="home-footer">
+            Believe in new beginnings.
+        </footer>
+
+    </main>
+
+    <p id="wishStatus" role="status">
+    Preparing your wish...
+</p>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
